@@ -1,7 +1,3 @@
-	<head>
-		<title>Informatica, Sistemi e Reti e Matematica</title>
-	</head>
-
 			<br>
 			<B><FONT FACE="Comic Sans MS"><FONT COLOR="blue"><FONT SIZE=4><center>ALAN TURING</center></FONT></FONT></FONT></B>
 			<br>
